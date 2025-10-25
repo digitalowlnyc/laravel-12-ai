@@ -1,3 +1,10 @@
+- **Fix admin modal**
+	- **Prompt:** the modal on the admin page to update a user has a gray full page overlay that prevents editting, can you fix that?
+	- **Editor:** Cursor
+	- **Model:** GPT-4
+	- **Mode:** Agent
+	- **Output:** ai_output/2025_10_25 15_43_40_fix_admin_modal.md
+
 - **Create admin page**
 	- **Prompt:** Create an admin page for administering users.
 	- **Editor:** Cursor
