@@ -1,0 +1,7 @@
+- **Create admin page**
+	- **Prompt:** Create an admin page for administering users.
+	- **Editor:** Cursor
+	- **Model:** GPT-4
+	- **Mode:** Agent
+	- **Output:** ai_output/2025_10_25 13_46_49_create_admin_page.md
+	- **Docs:** ADMIN_GUIDE.md
